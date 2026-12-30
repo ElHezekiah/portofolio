@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publishing Portfolio — MYPORTO</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul class="ul1">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="creating.html">Creating Portfolio</a></li>
+                <li><a href="publishing.html">Publishing Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="builder-wrap">
+        <section class="builder-hero">
+            <h1>Publishing Your Portfolio</h1>
+            <p>Review your saved draft from Creating Portfolio, export a ready-to-host HTML file, and pick a platform.</p>
+        </section>
+
+        <section class="builder-preview" id="publishSummaryCard">
+            <span class="preview-badge">Draft Status</span>
+            <h2 id="pubName">No draft found yet</h2>
+            <p class="preview-role" id="pubRole">Go to Creating Portfolio to fill your details first.</p>
+            <p id="pubBio"></p>
+            <div class="preview-project">
+                <h3>Featured Project</h3>
+                <p id="pubProject">-</p>
+            </div>
+            <div class="preview-socials" id="pubSocials"></div>
+
+            <div class="builder-actions">
+                <button type="button" id="downloadHtmlBtn" class="button">Download portfolio.html</button>
+                <button type="button" id="copyHtmlBtn" class="button">Copy HTML Code</button>
+                <a href="creating.html" class="button">Back to Edit</a>
+            </div>
+            <p id="publishFeedback" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="sec3">
+            <h2>Where to Publish</h2>
+            <ul>
+                <li><strong>GitHub Pages:</strong> Push your HTML/CSS files to a repository and enable Pages for a free custom/subdomain URL.</li>
+                <li><strong>Netlify Drop:</strong> Drag and drop your project folder for instant HTTPS hosting.</li>
+                <li><strong>Vercel:</strong> Connect a Git repo for automatic deploys whenever you update your portfolio.</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
