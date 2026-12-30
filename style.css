@@ -1,0 +1,93 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #0f172a;
+    background: #ffffff;
+    line-height: 1.65;
+}
+
+/* Navigasi */
+.site-nav {
+    max-width: 820px;
+    margin: 24px auto 0;
+    padding: 0 20px;
+}
+
+.ul1 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    perspective: 600px;
+}
+
+.ul1 li {
+    background: #f1f5f9;
+    border-radius: 10px;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                opacity 0.25s ease,
+                background-color 0.25s ease;
+}
+
+.ul1 li a {
+    display: block;
+    padding: 10px 18px;
+    text-decoration: none;
+    color: #1e293b;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.ul1 li:hover {
+    transform: translateZ(-24px) scale(0.92);
+    opacity: 0.78;
+    background: #e2e8f0;
+}
+
+.ul1 li a:focus-visible {
+    outline: 2px solid #0f172a;
+    outline-offset: 2px;
+    border-radius: 10px;
+}
+
+/* Konten utama */
+.sec2 {
+    max-width: 820px;
+    margin: 32px auto 64px;
+    padding: 0 20px;
+}
+
+.sec2 h1 {
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    margin: 0 0 12px;
+    line-height: 1.2;
+}
+
+.sec2 h2 {
+    font-size: 1.25rem;
+    margin: 28px 0 8px;
+    color: #1e293b;
+}
+
+.sec2 p {
+    margin: 0 0 14px;
+    color: #334155;
+}
+
+.sec2 ul {
+    padding-left: 20px;
+    color: #334155;
+}
+
+.sec2 li + li {
+    margin-top: 6px;
+}
